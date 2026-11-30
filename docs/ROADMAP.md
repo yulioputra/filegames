@@ -1,3 +1,3 @@
 # Status
-Selesai: 100 level + Endless, 8 burung berskill + pilih regu, TNT, bos, musik+sfx, toko, harian, pengaturan (volume, kurangi efek, ukuran UI), pencapaian, profil ringkas, lanjut dengan Extra Bird, auto-pause, mode landscape.
-Belum: jenis babi tambahan, bos multi-fase, kristal, bahasa Inggris, skin, leaderboard.
+Selesai: 100 level + Endless, 8 burung berskill, TNT, bos multi-fase, babi TNT/Baja, musik+sfx, toko, harian, misi, pengaturan, pencapaian, Mode Belajar (ulang soal salah), ikon/manifest, cadangan progres, efek PNG.
+Belum: kristal, bahasa Inggris UI, skin, leaderboard, memakai textures/badges/logo di UI, kompres audio, burung 01/05/06/07/11/13/15.

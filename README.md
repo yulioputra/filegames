@@ -1,17 +1,22 @@
-# BIRD SLING ADVENTURE
-Game ketapel burung (HTML5 Canvas + JavaScript + Matter.js). Mode Belajar (perkalian, tambah/kurang, kosakata Inggris), 100 level + Endless, 8 burung berskill, TNT, bos, musik per dunia.
-## Menjalankan
-Buka `index.html` (perlu internet untuk Matter.js dari CDN), atau `python3 tools/serve.py` lalu buka http://localhost:8000
-## Struktur
-```
-index.html
-css/     style.css, animations.css
-js/      config (data), state (save), fx (efek visual), audio (musik+sfx), ui (menu/karakter/toko), level, physics (skill/skor), input, render, main
-assets/characters/   gambar burung (birds/) dan babi (pigs/), lihat docs/CHARACTERS.md
-assets/audio/music/   13 lagu loop (menu, 10 dunia, boss, ending)
-assets/audio/sfx/     10 efek suara
-docs/    ANIMATIONS.md, ROADMAP.md      tools/serve.py
-```
-Karakter: menu Karakter. Di dalam level, ketuk burung di antrean bawah untuk menukar burung aktif. Esc=jeda, R=ulang, M=suara.
+# Bird Sling Adventure
 
-Mode edukasi: lihat docs/EDUKASI.md
+Game ketapel burung berbasis HTML5 Canvas + JavaScript + Matter.js dengan **Mode Belajar** untuk SMP kelas 9 (Matematika, IPA, Bahasa Inggris).
+
+**Main online:** https://USERNAME.github.io/NAMA-REPO/  _(ganti setelah GitHub Pages aktif)_
+
+## Fitur
+- 100 level + Endless, 10 dunia, bos multi-fase
+- 8 burung dengan skill berbeda, babi TNT dan Baja, blok kayu/batu/es/kaca/logam
+- Mode Belajar: soal otomatis dan bank soal, soal salah diulang, Laporan Belajar
+- Toko, misi harian, pencapaian, kode redeem, cadangan progres
+- Efek visual dan musik per dunia
+
+## Menjalankan
+Buka `index.html` (butuh internet untuk Matter.js), atau `python3 tools/serve.py` lalu buka http://localhost:8000.
+Kontrol: ketuk/Spasi = skill, Esc = jeda, R = ulang, M = suara.
+
+## Dokumentasi
+`docs/` (Mode Belajar, karakter, animasi, perubahan) dan `ASSETS.md` (sumber aset dan lisensi).
+
+## Lisensi
+Kode: MIT (lihat LICENSE). Aset: lihat ASSETS.md.

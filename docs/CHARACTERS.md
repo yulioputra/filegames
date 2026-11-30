@@ -6,9 +6,9 @@ Folder: `assets/characters/birds/` (15 burung) dan `assets/characters/pigs/` (17
 |---|---|
 | Bobo | birds_09_red_bird_variant |
 | Blitz | birds_03_blue_bird |
-| Chuck | birds_02_yellow_bird |
-| Bomb | birds_04_black_bird |
-| Matilda | birds_08_white_bird_variant |
+| Cika | birds_02_yellow_bird |
+| Dentum | birds_04_black_bird |
+| Mila | birds_08_white_bird_variant |
 | Titan | birds_10_orange_bird |
 | Frost | birds_12_ice_blue_bird |
 | Phoenix | birds_14_fire_red_bird |

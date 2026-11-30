@@ -19,7 +19,7 @@ if(!pigs)pig(pos[0]+35,GY-16,16,20);
 pig0=pigs;blk0=blocks;
 const sl=(S.pick?S.sel:Object.keys(BS)).filter(owned);if(!sl.length)sl.push('r');
 nb0=(EDU?7:5)+(n<8?1:0)+(pig0>4?1:0)+(boss?1:0)+(w>6?1:0);q=[];for(let i=0;i<nb0;i++)q.push(sl[i%sl.length]);
-mode='game';AU.music(k==10?'boss':'world'+(w+1));hud.style.display='block';scr('');updHud();if(EDU)eduInit();spawn();fx.banner(boss?'👑 BOSS: '+BOSS[w]:'Level '+n,(EDU?'🎓 '+EDN[EDU]+' · ':'')+WD[w][0]+(n>100?' · Endless':''),boss?'#ff5252':'#ffd23f')}
+mode='game';AU.music(k==10?'boss':'world'+(w+1));hud.style.display='block';scr('');updHud();if(EDU)eduInit();spawn();fx.banner(boss?'BOSS: '+BOSS[w]:'Level '+n,(EDU?EDN[EDU]+' · ':'')+WD[w][0]+(n>100?' · Endless':''),boss?'#ff5252':'#ffd23f')}
 function updHud(){document.getElementById('na').textContent=S.pu.aim;document.getElementById('ne').textContent=S.pu.ex}
 function usePu(k){if(mode!='game'||paused||st!='aim')return;if(S.pu[k]<1){toast('Beli di Toko dulu!');return}if(k=='aim'){if(aimOn)return;aimOn=1}else q.push('r');S.pu[k]--;save();updHud();toast(k=='aim'?'Target Aim aktif!':'+1 burung!')}
 function spawn(){fl.forEach(b=>Composite.remove(E.world,b));fl=[];cur=mk(SX,SY,q.shift(),1);st='aim'}
